@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Expand thinking by default",
+    "description": "Opens every Think row in Chat as it appears, so reasoning is readable without a click; clicking a row still collapses it. The row is opened once per appearance, and a reopened Turn expands its rows again."
+  }
+}
